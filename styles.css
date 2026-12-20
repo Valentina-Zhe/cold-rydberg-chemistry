@@ -1,0 +1,260 @@
+/* Cold Rydberg Chemistry at UCL | Academic / editorial iteration, December 2026
+   Colour is in the typography and scientific photographs, not in cards or banners.
+   No images here are generated or scientifically altered. */
+:root {
+  --paper: #fbfaf8;
+  --white: #fff;
+  --ink: #262b30;
+  --plum: #65435d;
+  --teal: #1e6971;
+  --amber: #a56947;
+  --muted: #606367;
+  --fine: #dcdad6;
+  --wide: 1120px;
+}
+* {box-sizing: border-box}
+html {scroll-behavior: smooth}
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px; line-height: 1.73; -webkit-font-smoothing: antialiased;
+}
+img {display: block; height: auto; max-width: 100%}
+figure {margin: 0}
+button, input {font: inherit}
+a {color: var(--teal); text-decoration-color: #94b7bb; text-underline-offset: 4px; text-decoration-thickness: 1px}
+a:hover {color: var(--plum); text-decoration-color: currentColor}
+a:focus-visible, button:focus-visible {outline: 2px solid var(--teal); outline-offset: 4px}
+p {margin: 0 0 1.2em}
+h1,h2,h3 {margin-top: 0; color: var(--plum); line-height: 1.27; font-weight: 400; letter-spacing: 0}
+.shell {width: 100%; max-width: var(--wide); margin-left: auto; margin-right: auto; padding-left: 42px; padding-right: 42px}
+.skip-link {position: absolute; z-index: 101; left: -10000px; top: 12px; padding: 10px 14px; background: #fff; color: var(--teal)}
+.skip-link:focus {left: 12px}
+/* A university group's identity, not a company masthead. */
+.site-header {background: var(--paper)}
+.masthead {padding-top: 28px; padding-bottom: 22px; display: flex; justify-content: space-between; align-items: center; gap: 26px}
+.identity {display: flex; flex-direction: column; line-height: 1.06; gap: 7px; color: var(--ink); text-decoration: none}
+.identity-title {font-size: 24px; font-weight: 500; letter-spacing: 0; color: var(--plum)}
+.identity-sub {font-size: 13px; font-weight: 400; letter-spacing: .012em; color: var(--teal)}
+.ucl-brand {display: block; flex: 0 0 118px}
+.ucl-brand img {width: 100%; height: auto}
+.nav-wrap {border-top: 1px solid var(--fine); border-bottom: 1px solid var(--fine)}
+.primary-nav {display: flex; align-items: center; gap: 39px; flex-wrap: wrap}
+.primary-nav a {color: #514f54; font-size: 15px; padding: 10px 0 9px; text-decoration: none; border-bottom: 2px solid transparent; white-space: nowrap}
+.primary-nav a[aria-current="page"] {color: var(--plum); border-bottom-color: var(--amber)}
+.primary-nav a:hover {color: var(--teal)}
+main {min-height: 52vh}
+/* Home — the composition the group supplied is the central visual, unboxed. */
+.homepage-feature {padding-top: 57px}
+.homepage-feature h1 {font-size: clamp(37px, 4.5vw, 54px); letter-spacing: 0; font-weight: 400; margin: 0 0 36px; color: var(--plum)}
+.homepage-feature h1 span {color: var(--teal)}
+.hero-figure {width: min(100%, 540px); margin: 0 auto; border: 0; padding: 0}
+.hero-figure .gallery-open {border: 0; background: none; padding: 0; width: 100%; cursor: zoom-in; display: block}
+.hero-figure img {display: block; width: 100%; height: auto; aspect-ratio: 4/3; object-fit: contain}
+.hero-figure figcaption {display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 4px 22px; margin-top: 15px; font-size: 13px; color: #62646a}
+.art-caption {color: var(--teal); font-size: 14.5px; font-style: italic; letter-spacing: -.005em}
+.credit {font-size: 10.5px; line-height: 1.5; max-width: 51ch; text-align: right; color: #767575}
+.credit a {color: inherit}
+.welcome-copy {max-width: 780px; margin: 68px auto 77px; padding: 0 0 0 20px; border-left: 2px solid #d8dfdf}
+.welcome-copy p {font-size: 16.5px; max-width: 75ch; line-height: 1.82; color: #343b3d; margin: 0 0 17px}
+.welcome-copy p.hero-intro {font-size: 19px; line-height: 1.73; color: #313139}
+.welcome-copy strong, .research-intro strong, .welcome-join strong, .contact-copy strong {color: var(--teal); font-weight: 600}
+.text-link {font-size: 14.5px !important; margin-top: 25px !important}
+.text-link a {text-decoration: none; border-bottom: 1px solid #83a5a6; padding-bottom: 3px; color: var(--teal)}
+.text-link a span {margin-left: 5px}
+.welcome-lower {display: grid; grid-template-columns: 1fr .8fr; gap: 95px; padding-top: 40px; padding-bottom: 90px; border-top: 1px solid var(--fine)}
+.welcome-lower h2 {font-size: 25px; margin: 0 0 25px}
+.news-story {display: grid; grid-template-columns: 108px 1fr; gap: 20px; padding-top: 12px}
+.news-story time {font-size: 12.5px; color: var(--amber); line-height: 1.5; padding-top: 3px}
+.news-story h3 {font-size: 17px; margin: 0 0 7px; color: var(--teal)}
+.news-story p {font-size: 15px; color: #51555c; max-width: 45ch; line-height: 1.76}
+.welcome-join p {font-size: 15px; color: #52565a; line-height: 1.76}
+/* Interior pages: one quiet rhythm, without bands and coloured blocks. */
+.page-heading-band {position: relative; overflow: hidden}
+.page-heading {padding-top: 66px; padding-bottom: 46px; position: relative; z-index: 1}
+.page-heading h1 {font-size: clamp(38px, 4vw, 50px); margin: 0 0 13px}
+.page-heading p {font-size: 16px; margin: 0; color: #62696c}
+.page-heading-band--research::after {
+  content: ""; position: absolute; top: 14px; right: max(5%, calc((100vw - 1100px)/2));
+  width: 400px; height: 185px; opacity: .14; pointer-events: none;
+  background: url("stark-map-n25-wide.webp") right center/contain no-repeat;
+}
+/* Research */
+.research-primary {padding-top: 7px; padding-bottom: 70px; display: grid; grid-template-columns: 1.12fr .88fr; gap: 65px; align-items: center}
+.research-intro h2 {font-size: 24px; margin: 0 0 22px}
+.research-intro p {font-size: 15.8px; line-height: 1.82; margin: 0 0 16px}
+.research-diagram img {max-height: 390px; object-fit: contain; width: 100%}
+.research-diagram figcaption {padding-top: 3px}
+.spectator-references {margin-top: 26px!important; padding-top: 17px; border-top: 1px solid var(--fine); font-size: 13px!important; line-height: 1.7!important; color: #5a6464}
+.references-label {color: var(--plum); font-weight: 600}
+.spectator-references a {text-decoration: underline; text-decoration-color: #a9b5b6}
+.research-sections {padding-top: 7px; padding-bottom: 64px; border-top: 1px solid var(--fine)}
+.topic {max-width: 1036px; padding: 31px 0 30px; border-bottom: 1px solid var(--fine); display: grid; grid-template-columns: .63fr 1.37fr; column-gap: 55px}
+.topic h2 {font-size: 19.5px; line-height: 1.34; margin: 0; color: var(--plum)}
+.topic p {font-size: 15.5px; line-height: 1.8; margin: 0; color: #4c5157}
+.topic-text {display: flex; align-items: start; gap: 26px}
+.topic-text p {flex: 1 1 auto}
+.ammonia-sketch {flex: 0 0 114px; text-align: center}
+.ammonia-sketch img {max-height: 95px; object-fit: contain; width: 108px; height: auto; margin: 0 auto}
+.ammonia-sketch figcaption {font-size: 12px; margin-top: 4px; color: var(--teal)}
+.lab-images {padding-top: 25px; padding-bottom: 91px}
+.lab-lead {margin-bottom: 27px}
+.lab-lead h2 {font-size: 26px; margin: 0 0 7px}
+.lab-lead p {font-size: 15px; line-height: 1.6; color: #606367; margin: 0}
+.lab-gallery {display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); align-items: start; gap: 32px 20px}
+.lab-gallery figure {min-width: 0}
+.gallery-open {display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; text-align: left}
+.lab-gallery img {width: 100%; aspect-ratio: 4/3; object-fit: cover}
+.gallery-open:hover img {opacity: .9}
+figcaption {font-size: 12px; line-height: 1.5; color: #6b6c6e; margin-top: 10px}
+/* People: candid photos and straightforward bios; no artificial headshot placeholders. */
+.people-area {padding-top: 0; padding-bottom: 43px}
+.people-section {padding: 31px 0 15px; border-top: 1px solid var(--fine)}
+.people-section:first-child {border-top: 0; padding-top: 0}
+.people-section h2 {font-size: 24px; margin: 0 0 26px}
+.person {display: grid; grid-template-columns: 150px 1fr; gap: 31px; align-items: start; max-width: 905px; margin: 0 0 37px}
+.person-photo {width: 150px; height: 170px; object-fit: cover; object-position: 50% 36%}
+.person-photo-placeholder {width:150px; height:170px; display:flex; align-items:center; justify-content:center; border:1px solid #dfdbd5; background:#f2f0ed; color:#72716c; text-align:center; font-size:12px; font-style:italic; line-height:1.4; padding:13px}
+.person:not(:has(.person-photo, .person-photo-placeholder)) {display: block; margin-left: 181px; max-width: 725px}
+.person-name {font-size: 20px; margin: 0 0 5px; color: var(--teal)}
+.person-role {font-size: 13px; margin: 0 0 10px; color: #777176}
+.person-bio {font-size: 15px; line-height: 1.79; color: #4f5258; margin: 0 0 7px}
+.person-profile {font-size: 14px; margin: 0}
+.people-section--project .person-photo {height: 160px}
+.group-moments {border-top: 1px solid var(--fine); padding-top: 37px; padding-bottom: 83px}
+.group-moments h2 {font-size: 24px; margin: 0 0 23px}
+.group-moments figure {width: min(100%, 480px)}
+.group-moments img {width: 100%; height: auto; max-height: 620px; object-fit: contain; object-position: center top}
+.group-moments figcaption {font-size: 13px; color: #606367; margin-top: 11px}
+/* Publications: bibliography, not a card grid. */
+.publications-list {padding-top: 0; padding-bottom: 83px}
+.publications-year {margin-bottom: 42px}
+.pub-year {font-size: 24px; color: var(--plum); margin: 0 0 23px; padding-bottom: 12px; border-bottom: 1px solid var(--fine)}
+.publication {max-width: 960px; padding: 0 0 23px}
+.publication-title {font-size: 16px; line-height: 1.55; margin: 0 0 4px; font-weight: 500}
+.publication-title a {text-decoration: none; color: var(--teal)}
+.publication-title a:hover {text-decoration: underline}
+.publication-authors {font-size: 14px; color: #4f5559; line-height: 1.6; margin: 0 0 2px}
+.publication-journal {font-size: 13.5px; font-style: italic; color: #6e7274; line-height: 1.56; margin: 0}
+.pub-note {font-size: 12.8px; font-style: normal}
+/* Contact */
+.contact-layout {display: grid; grid-template-columns: minmax(0,1fr) minmax(0,.81fr); gap: 86px; padding-top: 0; padding-bottom: 91px}
+.contact-copy h2 {font-size: 22px; margin: 0 0 17px}
+.contact-copy address {font-style: normal; font-size: 16px; line-height: 1.82; color: #4b5459; margin: 0 0 20px}
+.contact-copy p {font-size: 15.5px; line-height: 1.75}
+.contact-join {margin-top: 42px; padding-top: 23px; border-top: 1px solid var(--fine)}
+.contact-join h2 {font-size: 23px}
+.contact-photo img {width: 100%; height: auto; max-height: 440px; object-fit: cover}
+/* Simple attribution footer */
+.footer {border-top: 1px solid var(--fine)}
+.footer-top {padding-top: 31px; padding-bottom: 6px}
+.footer-name {font-size: 15px; font-weight: 500; color: var(--plum)}
+.footer-top p {font-size: 12.8px; color: #717073; margin-top: 4px}
+.footer-base {display: flex; justify-content: space-between; gap: 25px; padding-top: 12px; padding-bottom: 28px; font-size: 12.5px; color: #777476}
+.footer-base p {margin: 0}
+.footer-base a {color: var(--teal)}
+/* Accessible photo viewer, including the central composition */
+.photo-dialog {max-width: min(1090px,95vw); max-height: 94vh; border: 0; padding: 19px; background: #fcfbf9; box-shadow: 0 18px 75px #0005}
+.photo-dialog::backdrop {background: #111c2ecc}
+.photo-dialog img {max-height: 76vh; width: auto; max-width: 100%; object-fit: contain; margin: 0 auto}
+.photo-dialog p {font-size: 13px; margin: 9px 0 0; color: #505258}
+.dialog-close {display: block; margin: 0 0 12px auto; padding: 4px 5px; color: var(--plum); background: transparent; border: 0; cursor: pointer; font-size: 14px}
+.photo-dialog:not([open]) {display: none}
+/* Mobile: no decorative panels, no clipped artwork */
+@media (max-width:900px) {
+  .shell {padding-left: 32px; padding-right: 32px}
+  .research-primary {gap: 35px; grid-template-columns: 1fr .83fr}
+  .welcome-lower {gap: 38px}
+  .contact-layout {gap: 42px}
+}
+@media (max-width:700px) {
+  .shell {padding-left: 22px; padding-right: 22px}
+  .masthead {padding-top: 19px; padding-bottom: 17px; gap: 12px}
+  .identity-title {font-size: 19px}
+  .identity-sub {font-size: 12px}
+  .ucl-brand {flex-basis: 82px}
+  .primary-nav {gap: 0 20px}
+  .primary-nav a {font-size: 13.5px; padding: 8px 0 7px}
+  .homepage-feature {padding-top: 40px}
+  .homepage-feature h1 {font-size: clamp(35px,9vw,44px); line-height: 1.16; margin-bottom: 28px}
+  .hero-figure figcaption {display: block; margin-top: 9px}
+  .art-caption {display: block; font-size: 12px}
+  .credit {display: block; text-align: left; font-size: 10px; margin-top: 6px}
+  .welcome-copy {margin: 38px auto 50px; padding-left: 14px}
+  .welcome-copy p {font-size: 15.5px; line-height: 1.78}
+  .welcome-copy p.hero-intro {font-size: 17px}
+  .welcome-lower {display: block; padding-top: 36px; padding-bottom: 63px}
+  .welcome-lower h2 {font-size: 23px; margin-bottom: 15px}
+  .news-story {display: block}
+  .news-story time {display: block; margin-bottom: 9px}
+  .welcome-join {margin-top: 30px}
+  .page-heading {padding-top: 42px; padding-bottom: 35px}
+  .page-heading h1 {font-size: 39px}
+  .page-heading-band--research::after {width: 260px; opacity: .11; right: -35px}
+  .research-primary {display: block; padding-bottom: 51px}
+  .research-intro h2 {font-size: 21px}
+  .research-intro p {font-size: 15px; line-height: 1.76}
+  .research-diagram {margin-top: 28px}
+  .research-sections {padding-bottom: 38px}
+  .topic {display: block; padding: 24px 0}
+  .topic h2 {font-size: 19px; margin: 0 0 13px}
+  .topic p {font-size: 15px}
+  .topic-text {gap: 15px}
+  .ammonia-sketch {flex-basis: 88px}
+  .ammonia-sketch img {width: 86px}
+  .lab-images {padding-top: 13px; padding-bottom: 61px}
+  .lab-gallery {grid-template-columns: repeat(2,minmax(0,1fr)); gap: 23px 14px}
+  .lab-gallery img {aspect-ratio: 4/3}
+  .lab-gallery figcaption {font-size: 11px}
+  .people-section h2 {font-size: 22px}
+  .person {grid-template-columns: 107px 1fr; gap: 15px; margin-bottom: 28px}
+  .person-photo, .people-section--project .person-photo, .person-photo-placeholder {width: 107px; height: 127px}
+  .person:not(:has(.person-photo)) {margin-left: 0}
+  .person-name {font-size: 17px}
+  .person-bio {font-size: 13.8px; line-height: 1.72}
+  .group-moments {padding-top: 23px; padding-bottom: 63px}
+  .group-moments h2 {font-size: 22px}
+  .group-moments figure {width: min(100%, 480px)}
+  .pub-year {font-size: 22px}
+  .publication-title {font-size: 15.5px}
+  .publication-authors {font-size: 13.5px}
+  .contact-layout {display: block; padding-bottom: 67px}
+  .contact-photo {margin-top: 33px; max-width: 490px}
+  .footer-base {display: block}
+  .footer-base p+p {margin-top: 7px}
+}
+@media (max-width:400px) {
+  .identity-title {font-size: 17px}
+  .primary-nav {gap: 0 14px}
+  .primary-nav a {font-size: 12.6px}
+  .topic-text {display: block}
+  .ammonia-sketch {width: 110px; margin: 12px 0 0}
+}
+@media (prefers-reduced-motion: reduce) {html {scroll-behavior:auto}}
+
+/* Welcome: soft blue band behind the title and figure, with the n = 25–26 Stark map faintly at both edges */
+.hero-band {position: relative; overflow: hidden; background: linear-gradient(180deg, #eaf0f7 0%, #f3f6fa 70%, var(--paper) 100%)}
+.hero-band::before, .hero-band::after {
+  content: ""; position: absolute; top: 30px; bottom: 30px; width: 380px; opacity: .10; pointer-events: none;
+  background: url("stark-map-n25.webp") center/contain no-repeat;
+}
+.hero-band::before {left: -50px}
+.hero-band::after {right: -50px; transform: scaleX(-1)}
+.hero-band .homepage-feature {position: relative; z-index: 1; padding-bottom: 44px}
+.homepage-text .welcome-copy {margin-top: 56px}
+/* Research: Stark-map figure beside the spectroscopy text */
+.topic-figure .topic-text {display: flex; gap: 32px; align-items: flex-start}
+.topic-figure .topic-text p {flex: 1 1 auto}
+.stark-figure {flex: 0 0 230px}
+.stark-figure .gallery-open {border: 0; background: none; padding: 0; cursor: zoom-in; display: block}
+.stark-figure figcaption {font-size: 12.5px; line-height: 1.55; color: #62646a; margin-top: 8px}
+.topic-ref {display: block; margin-top: 10px; font-size: 13.5px}
+@media (max-width: 760px) {
+  .hero-band::before, .hero-band::after {width: 200px; opacity: .07}
+  .topic-figure .topic-text {flex-direction: column}
+  .stark-figure {flex-basis: auto; max-width: 300px}
+}
+/* Caption under the smaller Welcome figure: title then credit, stacked */
+.hero-figure figcaption {display: block}
+.hero-figure .art-caption, .hero-figure .credit {display: block; text-align: left}
+.hero-figure .credit {margin-top: 4px; font-size: 12px}
