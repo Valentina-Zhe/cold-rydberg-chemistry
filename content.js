@@ -8,7 +8,7 @@ window.SITE_CONTENT = {
     {
       "name": "Valentina Zhelyazkova",
       "role": "Royal Society University Research Fellow",
-      "description": "I did my PhD in the Centre for Cold Matter at Imperial College London, working on the laser cooling of CaF (only the third molecule to be laser-cooled at the time). After Imperial, I undertook a postdoctoral position in the group of Stephen Hogan at UCL, where I helped design and build a cryogenic setup for coupling Rydberg helium atoms to a surface-based superconducting microwave cavity. I was also involved in experiments on Rydberg-Stark spectroscopy of high Rydberg states of helium in oscillating fields, and on resonant energy-exchange processes between Rydberg atoms and polar molecules. After UCL, I spent about seven years in the group of Frédéric Merkt at ETH Zürich, where I worked on chip-based Rydberg-Stark deceleration and a merged-beam setup to study reactions between the He⁺ ion and a range of small molecules (CO, NH₃, CH₃F). I also developed the theoretical tools to calculate rotational-state- and collision-energy-dependent capture rate coefficients at collision energies close to absolute zero. In 2025, I was awarded a Royal Society University Research Fellowship to start my own research group in the Department of Physics and Astronomy at UCL, building the experimental and theoretical tools for the next generation of experiments on cold ion–molecule reactions within the orbit of a Rydberg electron.",
+      "description": "Valentina did her PhD in the Centre for Cold Matter at Imperial College London, working on the laser cooling of CaF (only the third molecule to be laser-cooled at the time). She then took up a postdoctoral position in the group of Stephen Hogan at UCL, where she helped design and build a cryogenic setup for coupling Rydberg helium atoms to a surface-based superconducting microwave cavity. She was also involved in experiments on Rydberg-Stark spectroscopy of high Rydberg states of helium in oscillating fields, and on resonant energy-exchange processes between Rydberg atoms and polar molecules. After UCL, she spent about seven years in the group of Frédéric Merkt at ETH Zürich, where she worked on chip-based Rydberg-Stark deceleration and a merged-beam setup to study reactions between the He⁺ ion and a range of small molecules (CO, NH₃, CH₃F). She also developed the theoretical tools to calculate rotational-state- and collision-energy-dependent capture rate coefficients at collision energies close to absolute zero. In 2025, she was awarded a Royal Society University Research Fellowship to start her own research group in the Department of Physics and Astronomy at UCL, building the experimental and theoretical tools for the next generation of experiments on cold ion–molecule reactions within the orbit of a Rydberg electron.",
       "image": "valentina.webp",
       "imageAlt": "Valentina Zhelyazkova",
       "profile": "https://profiles.ucl.ac.uk/46228-valentina-zhelyazkova",
@@ -40,14 +40,14 @@ window.SITE_CONTENT = {
     {
       "name": "Anne-Marie Reid",
       "year": 2026,
-      "description": "Hello! I'm Anne-Marie, a Physics Master's student at Imperial College London. I love all types of physics, and I am inspired by curiosity driven  research (\"blue sky science\"). During my time in Valentina's group, I have been calculating potential energy curves, looking for wells that can support bound states of Rydberg molecules (that we might be able to synthesise in the future!).",
+      "description": "Anne-Marie is a Physics Master’s student at Imperial College London. She loves all types of physics and is inspired by curiosity-driven (“blue sky”) research. In Valentina’s group, she has been calculating potential energy curves, looking for wells that can support bound states of Rydberg molecules that might one day be synthesised in the lab.",
       "image": "anne-marie.webp",
       "imageAlt": "Anne-Marie Reid holding a magnifying glass"
     },
     {
       "name": "Brandon Liu",
       "year": 2026,
-      "description": "Brandon joined us for a UCL MAPS summer internship, working on quantum scattering calculations of very-low-energy ion–molecule capture rates. He is an MSc Theoretical Physics student at UCL.",
+      "description": "Brandon joined the group for a UCL MAPS summer internship, working on quantum scattering calculations of very-low-energy ion–molecule capture rates. He is an MSc Theoretical Physics student at UCL.",
       "imagePlaceholder": true
     },
     {
