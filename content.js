@@ -34,7 +34,7 @@ window.SITE_CONTENT = {
     {
       "name": "Chengyue (Weeko) Wu",
       "year": 2026,
-      "description": "Weeko, an MSc Physics student at Imperial College London, worked on singlet–triplet mixing in helium Rydberg states.",
+      "description": "Weeko, an MSci Physics student at Imperial College London, worked on singlet–triplet mixing in helium Rydberg states.",
       "imagePlaceholder": true
     },
     {
